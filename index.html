@@ -110,6 +110,25 @@
             font-size: 0.875rem;
             line-height: 1.6;
         }
+
+        .company-footer details {
+            margin-top: 0.5rem;
+            color: var(--text-muted);
+            font-size: 0.875rem;
+        }
+
+        .company-footer summary {
+            display: list-item;
+            width: fit-content;
+            margin: 0 auto;
+            cursor: pointer;
+            text-decoration: underline;
+            text-underline-offset: 0.15em;
+        }
+
+        .company-footer details p {
+            margin-top: 0.35rem;
+        }
     </style>
 </head>
 
@@ -133,10 +152,17 @@
 
             <footer class="company-footer">
                 <p>
-                    Green Neuron Ltd. Registered in England and Wales, company number 16416876.<br />
-                    Registered office: 71-75 Shelton Street, Covent Garden, London, United Kingdom, WC2H 9JQ.<br />
+                    Green Neuron Ltd. Edinburgh, UK<br />
+                    Company number: 16416876<br />
                     VAT registration number: GB 519 9359 45.
                 </p>
+                <details>
+                    <summary>Company registration details</summary>
+                    <p>
+                        Registered in England and Wales.<br />
+                        Registered office: 71-75 Shelton Street, Covent Garden, London, United Kingdom, WC2H 9JQ.
+                    </p>
+                </details>
             </footer>
         </section>
     </main>
